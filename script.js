@@ -8,3 +8,23 @@ function getComputerChoice() {
 function getHumanChoice() {
     return prompt("What's your choice?").toLowerCase();
 }
+
+const rpsOptions = ["rock", "paper", "scissors"];
+
+function playRound(humanChoice, computerChoice) {
+    switch (rpsOptions.indexOf(humanChoice) - computerChoice) {
+        case -1:
+        case 2:
+            console.log(`You lose! ${rpsOptions[computerChoice]} beats ${humanChoice}`);
+            break;
+        case 1:
+        case -2:
+            console.log(`You win! ${humanChoice} beats ${rpsOptions[computerChoice]}`);
+            break;
+        case 0:
+            console.log(`${humanChoice} vs ${rpsOptions[computerChoice]}, It's a tie`);
+            break;
+    }
+}
+
+console.log(playRound(getHumanChoice(), getComputerChoice()));
