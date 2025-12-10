@@ -13,3 +13,7 @@ function getComputerChoice() {
     }
     return choice;
 }
+
+function getHumanChoice() {
+    return prompt("What's your choice?").toLowerCase();
+}
