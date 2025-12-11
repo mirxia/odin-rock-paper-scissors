@@ -15,9 +15,11 @@ function playRound(humanChoice, computerChoice) {
     switch ((rpsOptions.indexOf(humanChoice) - computerChoice + 3) % 3) {
         case 2:
             console.log(`You lose! ${rpsOptions[computerChoice]} beats ${humanChoice}`);
+            computerScore++;
             break;
         case 1:
             console.log(`You win! ${humanChoice} beats ${rpsOptions[computerChoice]}`);
+            humanScore++;
             break;
         case 0:
             console.log(`${humanChoice} vs ${rpsOptions[computerChoice]}, It's a tie`);
