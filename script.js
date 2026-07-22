@@ -8,18 +8,6 @@ function getHumanChoice() {
 
 const rpsOptions = ["rock", "paper", "scissors"];
 
-function playGame() {
-
-    let humanScore = 0;
-    let computerScore = 0;
-
-    for (i = 0; i < 5; i++) {
-        playRound(getHumanChoice(), getComputerChoice());
-    }
-
-    console.log(`The final score is ${humanScore} - ${computerScore} `);
-}
-
 function playRound(humanChoice, computerChoice) {
     switch ((rpsOptions.indexOf(humanChoice) - computerChoice + 3) % 3) {
         case 2:
@@ -36,4 +24,16 @@ function playRound(humanChoice, computerChoice) {
     }
 }
 
-playGame();
+// function playGame() {
+
+//     let humanScore = 0;
+//     let computerScore = 0;
+
+//     for (i = 0; i < 5; i++) {
+//         playRound(getHumanChoice(), getComputerChoice());
+//     }
+
+//     console.log(`The final score is ${humanScore} - ${computerScore} `);
+// }
+
+// playGame();
