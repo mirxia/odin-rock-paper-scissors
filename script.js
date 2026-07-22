@@ -59,6 +59,12 @@ function getWinner() {
 const buttons = document.querySelectorAll("button");
 buttons.forEach(button => {
     button.addEventListener("click", (e) =>{
+        if (rounds === 5) {
+            humanScore = 0;
+            computerScore = 0;
+            rounds = 0;
+            document.querySelector(".history").replaceChildren();
+        }
         playRound(e.target.id, getComputerChoice());
         if (rounds != 5) {
             score.textContent = `Current score: human ${humanScore} - computer ${computerScore}.`
